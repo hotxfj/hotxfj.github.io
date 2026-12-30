@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem('color-scheme')??'light dark';}catch{}</script>
+  <meta name="apple-itunes-app" content="app-id=6843244643">
+  <title>HushDome: Adaptive White Noise — 12-Band On-Device Acoustic Shield</title>
+  <meta name="description" content="12-band real-time STFT adaptive white noise (63 Hz – 10 kHz) with Apple Sound Analysis safety alerts, ≥45 dB precision notch filter, and 100% RAM-only zero-recording DSP.">
+  <meta property="og:title" content="HushDome: Adaptive White Noise — Jeff Xu Studio">
+  <meta property="og:description" content="5.6 MB native iPhone &amp; iPad acoustic shield. Targeted 12-band masking, on-device smoke alarm &amp; siren pass-through, and zero audio recording.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hotxfj.github.io/hushdome/">
+  <meta property="og:image" content="https://hotxfj.github.io/assets/icons/hushdome.jpg">
+  <link rel="canonical" href="https://hotxfj.github.io/hushdome/">
+  <link rel="icon" type="image/jpeg" href="/assets/icons/hushdome.jpg">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body data-accent="hushdome">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-mark" href="/" aria-label="Jeff Xu Studio home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Jeff Xu</span>
+        <span class="brand-handle">@JeffXu_io</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/">Studio</a></li>
+          <li><a href="/veilmark/">VeilMark</a></li>
+          <li><a href="/hushdome/" aria-current="page">HushDome</a></li>
+          <li><a href="/michi/">Michi</a></li>
+          <li><a href="/azure/">Azure</a></li>
+          <li><a href="/mosslight/">Mosslight</a></li>
+          <li><a href="/press/">Press &amp; Privacy</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle light or dark appearance">
+          <span class="theme-to-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="theme-to-light" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-stack">
+          <div class="hero-app-head">
+            <img class="app-icon app-icon-lg" src="/assets/icons/hushdome.jpg" width="512" height="512" alt="HushDome app icon" fetchpriority="high" decoding="async">
+            <div>
+              <span class="eyebrow">Acoustic Shield · 12-Band Real-Time DSP</span>
+              <h1 class="page-title">HushDome</h1>
+            </div>
+          </div>
+          <p class="lead">
+            Ordinary white noise blasts every frequency equally, fatiguing your ears and hiding real emergencies. <strong>HushDome</strong> shapes a 12-band acoustic dome around ambient noise in RAM — and instantly ducks -20 dB when a smoke alarm or siren sounds.
+          </p>
+          <div class="spec-strip tnum">
+            <span><strong>5.6 MB</strong> Native Binary</span>
+            <span><strong>iPhone &amp; iPad</strong></span>
+            <span><strong>v1.4.1</strong></span>
+            <span><strong>Free + One-Time Pro</strong></span>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/hushdome-adaptive-white-noise/id6843244643" rel="noopener noreferrer">Download on the App Store</a>
+            <button class="btn btn-secondary" type="button" data-qr-open
+              data-app-name="HushDome"
+              data-qr-src="/assets/qr/hushdome.svg"
+              data-icon-src="/assets/icons/hushdome.jpg"
+              data-store-url="https://apps.apple.com/us/app/hushdome-adaptive-white-noise/id6843244643">Scan QR with iPhone</button>
+            <a class="btn btn-ghost" href="/hushdome-support/">Support &amp; Privacy</a>
+          </div>
+        </div>
+
+        <figure class="device-frame" style="max-inline-size: 19rem; margin-inline: auto;">
+          <div class="device-bezel">
+            <img src="/assets/shots/hushdome-1.jpg" width="600" height="1304" alt="HushDome 12-band adaptive masking interface on iPhone" fetchpriority="high" decoding="async">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive 12-Band Acoustic Dome Visualizer -->
+    <section class="section section-divider" aria-labelledby="hd-demo-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Interactive 12-Band STFT Simulator</span>
+          <h2 id="hd-demo-heading" class="section-title">Watch the Acoustic Dome conform — and step aside for emergencies.</h2>
+          <p>Switch room states below to observe how HushDome’s 63 Hz – 10 kHz dome targets noisy bands, recedes to -8 dB in quiet bands, and drops -20 dB on safety sound detection.</p>
+        </div>
+
+        <div class="demo-shell" data-hd-demo>
+          <div class="demo-header">
+            <div class="demo-controls" role="group" aria-label="Acoustic environment scenarios">
+              <button class="seg-btn" type="button" data-hd-mode="quiet" aria-pressed="false">Quiet Room</button>
+              <button class="seg-btn" type="button" data-hd-mode="office" aria-pressed="true">Office Chatter</button>
+              <button class="seg-btn seg-btn-alert" type="button" data-hd-mode="alarm" aria-pressed="false">Smoke Alarm Detected (-20 dB Pass-Through)</button>
+            </div>
+            <span class="pill pill-ok">RAM-Only · Zero Recording</span>
+          </div>
+
+          <div class="hd-stage">
+            <div class="hd-status-bar">
+              <span class="hd-badge" data-hd-badge data-state="normal">Office Chatter · Targeted Speech Masking</span>
+              <span class="mono" style="font-size:0.78rem; color:#94a3b8;">IEC 61672 A-Weighting · 63 Hz – 10 kHz</span>
+            </div>
+
+            <svg class="hd-svg" viewBox="0 0 720 260" role="img" aria-label="12-band real-time acoustic spectrum showing ambient noise bars and HushDome adaptive masking curve">
+              <!-- Horizontal reference grid -->
+              <g stroke="rgba(255,255,255,0.09)" stroke-width="1" stroke-dasharray="4 4">
+                <line x1="24" y1="54" x2="696" y2="54"/>
+                <line x1="24" y1="108" x2="696" y2="108"/>
+                <line x1="24" y1="162" x2="696" y2="162"/>
+                <line x1="24" y1="216" x2="696" y2="216" stroke-dasharray="0" stroke="rgba(255,255,255,0.2)"/>
+              </g>
+
+              <!-- 12 Ambient Noise Bars -->
+              <g>
+                <rect class="hd-bar" data-hd-bar x="32" y="175" width="28" height="41" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="88" y="137" width="28" height="79" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="144" y="126" width="28" height="90" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="200" y="89" width="28" height="127" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="256" y="75" width="28" height="141" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="312" y="68" width="28" height="148" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="368" y="82" width="28" height="134" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="424" y="102" width="28" height="114" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="480" y="130" width="28" height="86" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="536" y="161" width="28" height="55" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="592" y="182" width="28" height="34" rx="6" fill="rgba(148,163,184,0.42)"/>
+                <rect class="hd-bar" data-hd-bar x="648" y="192" width="28" height="24" rx="6" fill="rgba(148,163,184,0.42)"/>
+              </g>
+
+              <!-- Adaptive Shield Dome Fill & Curve -->
+              <path class="hd-dome-fill" data-hd-dome-fill d="M 46 171 L 662 190 L 662 216 L 46 216 Z" fill="rgba(129, 140, 248, 0.24)"/>
+              <path class="hd-dome-path" data-hd-dome-line d="M 46 171 L 662 190" fill="none" stroke="#818cf8" stroke-width="3.2" stroke-linecap="round"/>
+
+              <!-- Frequency Axis Labels -->
+              <g fill="#94a3b8" font-size="11" font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+                <text x="46" y="242">63</text>
+                <text x="102" y="242">125</text>
+                <text x="158" y="242">250</text>
+                <text x="214" y="242">500</text>
+                <text x="270" y="242">750</text>
+                <text x="326" y="242">1k</text>
+                <text x="382" y="242">1.5k</text>
+                <text x="438" y="242">2k</text>
+                <text x="494" y="242">3k</text>
+                <text x="550" y="242">4k</text>
+                <text x="606" y="242">6k</text>
+                <text x="662" y="242">10k Hz</text>
+              </g>
+            </svg>
+
+            <div class="hd-metrics tnum">
+              <div class="hd-metric">
+                <div class="hd-metric-label">Masking Output</div>
+                <div class="hd-metric-val" data-hd-shield>+6.4 dB Speech · -8 dB Quiet</div>
+              </div>
+              <div class="hd-metric">
+                <div class="hd-metric-label">DSP Engine</div>
+                <div class="hd-metric-val" data-hd-latency>2048-pt A-Weighted</div>
+              </div>
+              <div class="hd-metric">
+                <div class="hd-metric-label">Safety Classifier</div>
+                <div class="hd-metric-val" data-hd-alert>Speech Band Locked</div>
+              </div>
+              <div class="hd-metric">
+                <div class="hd-metric-label">Audio Storage</div>
+                <div class="hd-metric-val" style="color:#34d399;">0 Bytes Saved / Uploaded</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Pillars -->
+    <section class="section section-divider" aria-labelledby="hd-pillars">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Acoustic Precision</span>
+          <h2 id="hd-pillars" class="section-title">Lower listening volume. Higher real-world safety.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-kicker">01 · Targeted Spectrum Masking</span>
+            <h3 class="card-title">12-Band STFT (63 Hz – 10 kHz)</h3>
+            <p>Analyzes room noise on-device via 2048-point STFT (10.7 ms hop, IEC 61672 A-weighting). HushDome lifts its soft acoustic dome only where voices, fridge hum, or traffic intrude while pulling quiet bands down to -8 dB.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-kicker">02 · Apple Sound Analysis</span>
+            <h3 class="card-title">On-Device Safety Sound Alerts</h3>
+            <p>Continuously listens locally for smoke and fire alarms, emergency sirens, crying, car horns, glass breaking, and doorbells — triggering a triple haptic pulse and immediately pausing or ducking the shield by -20 dB.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-kicker">03 · Hearing Comfort &amp; Privacy</span>
+            <h3 class="card-title">Precision Notch &amp; Zero Recording</h3>
+            <p>Includes a ≥45 dB ear-care notch filter with ISO 226 tone matching, Call-Out name awareness, and -50 dB Weber-Fechner sleep fade. Every audio buffer lives transiently in RAM — zero recording, zero saving, zero cloud upload.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section section-divider" aria-labelledby="hd-shots">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Official App Store Captures</span>
+          <h2 id="hd-shots" class="section-title">Inside HushDome v1.4.1.</h2>
+        </div>
+        <div class="gallery-portrait">
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/hushdome-1.jpg" width="600" height="1304" alt="HushDome official App Store screenshot 1" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Real-time 12-band adaptive acoustic shield</figcaption>
+          </figure>
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/hushdome-2.jpg" width="600" height="1304" alt="HushDome official App Store screenshot 2" loading="lazy" decoding="async">
+            </div>
+            <figcaption>On-device safety sound detection &amp; instant -20 dB ducking</figcaption>
+          </figure>
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/hushdome-3.jpg" width="600" height="1304" alt="HushDome official App Store screenshot 3" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Call-Out awareness, ≥45 dB notch &amp; Weber-Fechner sleep fade</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="section section-divider" aria-labelledby="hd-dl">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="hero-stack">
+            <span class="eyebrow">5.6 MB · Zero Audio Recording</span>
+            <h2 id="hd-dl" class="section-title">Download HushDome on iPhone &amp; iPad.</h2>
+            <p class="lead">Free to experience with an optional one-time Pro unlock. Works completely offline in Airplane Mode.</p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="https://apps.apple.com/us/app/hushdome-adaptive-white-noise/id6843244643" rel="noopener noreferrer">Download on the App Store</a>
+              <a class="btn btn-secondary" href="/hushdome-support/">Support &amp; Privacy Policy</a>
+            </div>
+          </div>
+          <div class="qr-inline-card">
+            <div class="qr-frame">
+              <img src="/assets/qr/hushdome.svg" width="240" height="240" alt="QR code to download HushDome on the US App Store" loading="lazy" decoding="async">
+            </div>
+            <span class="qr-caption">Scan with iPhone Camera for App Store</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-mark" href="/"><span class="brand-dot" aria-hidden="true"></span><span>Jeff Xu Studio</span></a>
+          <p style="margin-block-start: 0.75rem;">HushDome: Adaptive White Noise · App ID 6843244643 · RAM-Only Zero Recording.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Products</h2>
+          <ul class="footer-list">
+            <li><a href="/veilmark/">VeilMark</a></li>
+            <li><a href="/hushdome/">HushDome</a></li>
+            <li><a href="/michi/">Michi</a></li>
+            <li><a href="/azure/">Azure Aquarium</a></li>
+            <li><a href="/mosslight/">Mosslight Aquarium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>HushDome Links</h2>
+          <ul class="footer-list">
+            <li><a href="https://apps.apple.com/us/app/hushdome-adaptive-white-noise/id6843244643" rel="noopener noreferrer">US App Store</a></li>
+            <li><a href="/hushdome-support/">Support &amp; Privacy Policy</a></li>
+            <li><a href="/press/">Press Kit &amp; Assets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Contact</h2>
+          <ul class="footer-list">
+            <li><a href="https://x.com/JeffXu_io" rel="noopener noreferrer">X (@JeffXu_io)</a></li>
+            <li><a href="mailto:hotxfj@icloud.com">hotxfj@icloud.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Jeff Xu (@JeffXu_io) · Data Not Collected</span>
+        <span><a href="/">Back to Studio Home</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="qr-dialog" class="qr-dialog" closedby="any" aria-labelledby="qr-dialog-title">
+    <div class="qr-dialog-inner">
+      <img class="app-icon app-icon-sm" data-qr-icon src="/assets/icons/hushdome.jpg" width="512" height="512" alt="HushDome icon">
+      <h1 id="qr-dialog-title">Get HushDome</h1>
+      <p data-qr-subtitle>Point your iPhone or iPad camera to open the US App Store.</p>
+      <div class="qr-frame">
+        <img data-qr-img src="/assets/qr/hushdome.svg" width="240" height="240" alt="HushDome App Store QR code">
+      </div>
+      <div class="qr-dialog-actions">
+        <a class="btn btn-primary btn-sm" data-qr-link href="https://apps.apple.com/us/app/hushdome-adaptive-white-noise/id6843244643" rel="noopener noreferrer">Open App Store</a>
+        <form method="dialog"><button class="btn btn-secondary btn-sm" type="submit" autofocus>Done</button></form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

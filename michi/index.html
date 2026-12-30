@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem('color-scheme')??'light dark';}catch{}</script>
+  <meta name="apple-itunes-app" content="app-id=6823641813">
+  <title>Michi: Private Photo Vault — Two Independent Encrypted Vaults, Zero Lock-In</title>
+  <meta name="description" content="Two completely isolated encrypted photo vaults with two independent encryption keys, in-app camera, free private Apple iCloud (CloudKit) backup, and one-tap lossless export across Mac, iPad, and iPhone.">
+  <meta property="og:title" content="Michi: Private Photo Vault — Jeff Xu Studio">
+  <meta property="og:description" content="14.8 MB Universal app (Mac, iPad, iPhone). Two independent vaults, free encrypted Apple iCloud backup, zero third-party servers, and one-time Pro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hotxfj.github.io/michi/">
+  <meta property="og:image" content="https://hotxfj.github.io/assets/icons/michi.jpg">
+  <link rel="canonical" href="https://hotxfj.github.io/michi/">
+  <link rel="icon" type="image/jpeg" href="/assets/icons/michi.jpg">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body data-accent="michi">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-mark" href="/" aria-label="Jeff Xu Studio home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Jeff Xu</span>
+        <span class="brand-handle">@JeffXu_io</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/">Studio</a></li>
+          <li><a href="/veilmark/">VeilMark</a></li>
+          <li><a href="/hushdome/">HushDome</a></li>
+          <li><a href="/michi/" aria-current="page">Michi</a></li>
+          <li><a href="/azure/">Azure</a></li>
+          <li><a href="/mosslight/">Mosslight</a></li>
+          <li><a href="/press/">Press &amp; Privacy</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle light or dark appearance">
+          <span class="theme-to-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="theme-to-light" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-stack">
+          <div class="hero-app-head">
+            <img class="app-icon app-icon-lg" src="/assets/icons/michi.jpg" width="512" height="512" alt="Michi Private Photo Vault app icon" fetchpriority="high" decoding="async">
+            <div>
+              <span class="eyebrow">Dual-Lock Vault · Private CloudKit</span>
+              <h1 class="page-title">Michi</h1>
+            </div>
+          </div>
+          <p class="lead">
+            A calm, uncompromising private photo vault with <strong>two independent passcodes and two separate encryption keys</strong>. Back up encrypted originals directly to your personal Apple iCloud for free — zero third-party servers and zero lock-in.
+          </p>
+          <div class="spec-strip tnum">
+            <span><strong>14.8 MB</strong> Native Binary</span>
+            <span><strong>Universal</strong> Mac · iPad · iPhone</span>
+            <span><strong>v1.3</strong></span>
+            <span><strong>Free (incl. Encrypted iCloud Backup) + One-Time Pro</strong></span>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/michi-private-photo-vault/id6823641813" rel="noopener noreferrer">Download on the App Store</a>
+            <button class="btn btn-secondary" type="button" data-qr-open
+              data-app-name="Michi"
+              data-qr-src="/assets/qr/michi.svg"
+              data-icon-src="/assets/icons/michi.jpg"
+              data-store-url="https://apps.apple.com/us/app/michi-private-photo-vault/id6823641813">Scan QR with iPhone</button>
+            <a class="btn btn-ghost" href="/michi-photos-support/">Support &amp; Privacy</a>
+          </div>
+        </div>
+
+        <figure class="device-frame" style="max-inline-size: 19rem; margin-inline: auto;">
+          <div class="device-bezel">
+            <img src="/assets/shots/michi-1.jpg" width="600" height="1304" alt="Michi Private Photo Vault dual-lock interface on iPhone" fetchpriority="high" decoding="async">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Dual-Vault Switcher Demo -->
+    <section class="section section-divider" aria-labelledby="michi-demo-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Interactive Dual-Key Isolation Model</span>
+          <h2 id="michi-demo-heading" class="section-title">Two passcodes. Two encryption keys. Zero cross-visibility.</h2>
+          <p>Toggle passcodes below to see how unlocking one vault decrypts only its own library while keeping the second vault cryptographically sealed and unseen.</p>
+        </div>
+
+        <div class="demo-shell" data-michi-demo>
+          <div class="demo-header">
+            <div class="demo-controls" role="group" aria-label="Simulate Michi vault passcode">
+              <button class="seg-btn" type="button" data-vault-select="a" aria-pressed="true">Passcode A → Primary Vault</button>
+              <button class="seg-btn" type="button" data-vault-select="b" aria-pressed="false">Passcode B → Private Vault</button>
+              <button class="seg-btn" type="button" data-vault-select="locked" aria-pressed="false">Lock All</button>
+            </div>
+            <span class="pill pill-ok">Face ID / Touch ID + Vault Passcode</span>
+          </div>
+
+          <p class="mono" style="font-size:0.84rem; color:var(--text-secondary); margin-block-end:1rem;" data-vault-status>
+            Passcode A verified: Vault A decrypted in memory. Vault B stays locked and completely invisible.
+          </p>
+
+          <div class="michi-stage">
+            <div class="vault-pane" data-vault-pane="a" data-open="true">
+              <div class="copy-card-head">
+                <h3 class="card-title">Vault A · Everyday Docs</h3>
+                <span class="pill pill-accent mono" data-pane-state>Unlocked · Key A Active</span>
+              </div>
+              <p style="font-size:0.88rem; color:var(--text-secondary);">Encrypted strictly under Key A. Ideal for passports, receipts, or daily notes.</p>
+              <div class="vault-thumbs">
+                <div class="vault-tile">ID_Scan</div>
+                <div class="vault-tile">Lease_PDF</div>
+                <div class="vault-tile">Notes_04</div>
+              </div>
+            </div>
+
+            <div class="vault-pane" data-vault-pane="b" data-open="false">
+              <div class="copy-card-head">
+                <h3 class="card-title">Vault B · Isolated Private</h3>
+                <span class="pill mono" data-pane-state>Sealed · Zero Footprint</span>
+              </div>
+              <p style="font-size:0.88rem; color:var(--text-secondary);">Encrypted under an independent Key B. When Vault A is open, Vault B leaves zero UI indicators.</p>
+              <div class="vault-thumbs">
+                <div class="vault-tile">AES-GCM</div>
+                <div class="vault-tile">AES-GCM</div>
+                <div class="vault-tile">AES-GCM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section section-divider" aria-labelledby="michi-pillars">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Built for Long-Term Ownership</span>
+          <h2 id="michi-pillars" class="section-title">No proprietary clouds. No hostage exports.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-kicker">01 · Dual-Lock Architecture</span>
+            <h3 class="card-title">Two Independent Vaults &amp; Keys</h3>
+            <p>Configure two separate passcodes tied to two cryptographically isolated photo vaults. Opening one leaves the other completely sealed and invisible, with optional Face ID / Touch ID plus mandatory vault passcode enforcement.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-kicker">02 · Clean Ingestion</span>
+            <h3 class="card-title">In-App Camera &amp; Share Extension</h3>
+            <p>Capture photos and videos directly inside Michi so they never touch your system Photos library or Recently Deleted album. Send files straight from Safari or any app into your chosen vault via the native Share Sheet.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-kicker">03 · Private CloudKit &amp; Zero Lock-In</span>
+            <h3 class="card-title">Free Encrypted iCloud Backup</h3>
+            <p>Encrypted backups sync straight into your personal Apple iCloud container — never a third-party server. Free device storage after verified backup (“Back Up &amp; Free Space”), export lossless originals anytime, or unlock one-time Pro for selective iPhone/iPad/Mac sync and lossless encrypted video trimming.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section section-divider" aria-labelledby="michi-shots">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Official App Store Captures</span>
+          <h2 id="michi-shots" class="section-title">Minimalist privacy on iPhone, iPad, and Mac.</h2>
+        </div>
+        <div class="gallery-portrait">
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/michi-1.jpg" width="600" height="1304" alt="Michi official App Store screenshot 1" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Two independent vaults protected by separate encryption keys</figcaption>
+          </figure>
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/michi-2.jpg" width="600" height="1304" alt="Michi official App Store screenshot 2" loading="lazy" decoding="async">
+            </div>
+            <figcaption>In-app capture &amp; Share Extension bypassing system Photos</figcaption>
+          </figure>
+          <figure class="device-frame">
+            <div class="device-bezel">
+              <img src="/assets/shots/michi-3.jpg" width="600" height="1304" alt="Michi official App Store screenshot 3" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Free private Apple iCloud (CloudKit) backup &amp; lossless export</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Banner -->
+    <section class="section section-divider" aria-labelledby="michi-dl">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="hero-stack">
+            <span class="eyebrow">Universal · Free Encrypted iCloud Backup</span>
+            <h2 id="michi-dl" class="section-title">Download Michi for Mac, iPad &amp; iPhone.</h2>
+            <p class="lead">Encrypted iCloud backup and lossless export are free forever. Unlock selective cross-device sync and encrypted video trimming once with Pro.</p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="https://apps.apple.com/us/app/michi-private-photo-vault/id6823641813" rel="noopener noreferrer">Download on the App Store</a>
+              <a class="btn btn-secondary" href="/michi-photos-support/">Support &amp; Privacy Policy</a>
+            </div>
+          </div>
+          <div class="qr-inline-card">
+            <div class="qr-frame">
+              <img src="/assets/qr/michi.svg" width="240" height="240" alt="QR code to download Michi on the US App Store" loading="lazy" decoding="async">
+            </div>
+            <span class="qr-caption">Scan with iPhone Camera for App Store</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-mark" href="/"><span class="brand-dot" aria-hidden="true"></span><span>Jeff Xu Studio</span></a>
+          <p style="margin-block-start: 0.75rem;">Michi: Private Photo Vault · App ID 6823641813 · Private Apple CloudKit.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Products</h2>
+          <ul class="footer-list">
+            <li><a href="/veilmark/">VeilMark</a></li>
+            <li><a href="/hushdome/">HushDome</a></li>
+            <li><a href="/michi/">Michi</a></li>
+            <li><a href="/azure/">Azure Aquarium</a></li>
+            <li><a href="/mosslight/">Mosslight Aquarium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Michi Links</h2>
+          <ul class="footer-list">
+            <li><a href="https://apps.apple.com/us/app/michi-private-photo-vault/id6823641813" rel="noopener noreferrer">US App Store</a></li>
+            <li><a href="/michi-photos-support/">Support &amp; Privacy Policy</a></li>
+            <li><a href="/press/">Press Kit &amp; Assets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Contact</h2>
+          <ul class="footer-list">
+            <li><a href="https://x.com/JeffXu_io" rel="noopener noreferrer">X (@JeffXu_io)</a></li>
+            <li><a href="mailto:hotxfj@icloud.com">hotxfj@icloud.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Jeff Xu (@JeffXu_io) · Data Not Collected</span>
+        <span><a href="/">Back to Studio Home</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="qr-dialog" class="qr-dialog" closedby="any" aria-labelledby="qr-dialog-title">
+    <div class="qr-dialog-inner">
+      <img class="app-icon app-icon-sm" data-qr-icon src="/assets/icons/michi.jpg" width="512" height="512" alt="Michi icon">
+      <h1 id="qr-dialog-title">Get Michi</h1>
+      <p data-qr-subtitle>Point your iPhone or iPad camera to open the US App Store.</p>
+      <div class="qr-frame">
+        <img data-qr-img src="/assets/qr/michi.svg" width="240" height="240" alt="Michi App Store QR code">
+      </div>
+      <div class="qr-dialog-actions">
+        <a class="btn btn-primary btn-sm" data-qr-link href="https://apps.apple.com/us/app/michi-private-photo-vault/id6823641813" rel="noopener noreferrer">Open App Store</a>
+        <form method="dialog"><button class="btn btn-secondary btn-sm" type="submit" autofocus>Done</button></form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
